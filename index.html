@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tostadero — Simulador de Café de Especialidad</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,900&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand__mark">●</span>
+      <div>
+        <h1 class="brand__name">TOSTADERO</h1>
+        <p class="brand__tag">café de especialidad</p>
+      </div>
+    </div>
+
+    <button id="btnAbrirCarrito" class="cart-btn" aria-label="Abrir carrito">
+      <span class="cart-btn__icon">🛒</span>
+      <span id="cartCount" class="cart-btn__count">0</span>
+    </button>
+  </header>
+
+  <main class="layout">
+    <section class="hero">
+      <p class="hero__kicker">tueste fresco · envío nacional</p>
+      <h2 class="hero__title">El café que despierta<br /><em>tu mejor versión</em></h2>
+      <p class="hero__lead">Granos de origen, accesorios de extracción y bebidas listas para disfrutar.</p>
+    </section>
+
+    <!-- Filtros por categoría -->
+    <nav id="filtros" class="filtros" aria-label="Filtrar por categoría"></nav>
+
+    <!-- Catálogo: se renderiza desde JavaScript -->
+    <section id="catalogo" class="catalogo" aria-live="polite">
+      <div class="cargando">Cargando catálogo…</div>
+    </section>
+  </main>
+
+  <!-- Panel lateral del carrito -->
+  <aside id="panelCarrito" class="carrito" aria-hidden="true">
+    <div class="carrito__head">
+      <h3>Tu pedido</h3>
+      <button id="btnCerrarCarrito" class="carrito__close" aria-label="Cerrar">✕</button>
+    </div>
+
+    <div id="carritoItems" class="carrito__items"></div>
+
+    <div class="carrito__foot">
+      <div class="carrito__total">
+        <span>Total</span>
+        <strong id="carritoTotal">$0</strong>
+      </div>
+      <button id="btnVaciar" class="btn btn--ghost">Vaciar</button>
+      <button id="btnCheckout" class="btn btn--solid">Finalizar compra</button>
+    </div>
+  </aside>
+
+  <div id="overlay" class="overlay" hidden></div>
+
+  <footer class="site-footer">
+    <p>Proyecto educativo JavaScript · Tostadero</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nombre": "Espresso Etiopía",
+    "categoria": "Granos",
+    "descripcion": "Notas florales y cítricas. Tueste claro de origen único.",
+    "precio": 8900,
+    "stock": 12,
+    "emoji": "🌱"
+  },
+  {
+    "id": 2,
+    "nombre": "Blend de la Casa",
+    "categoria": "Granos",
+    "descripcion": "Cuerpo intenso con final achocolatado. Ideal para todos los días.",
+    "precio": 6500,
+    "stock": 20,
+    "emoji": "🫘"
+  },
+  {
+    "id": 3,
+    "nombre": "Cold Brew Botella",
+    "categoria": "Bebidas",
+    "descripcion": "Extracción en frío de 18 horas. Suave y refrescante.",
+    "precio": 4200,
+    "stock": 8,
+    "emoji": "🧊"
+  },
+  {
+    "id": 4,
+    "nombre": "Prensa Francesa",
+    "categoria": "Accesorios",
+    "descripcion": "350ml de vidrio borosilicato. Café de cuerpo completo en casa.",
+    "precio": 15800,
+    "stock": 5,
+    "emoji": "🫖"
+  },
+  {
+    "id": 5,
+    "nombre": "Filtros V60 x100",
+    "categoria": "Accesorios",
+    "descripcion": "Papel sin blanquear. Compatible con dripper cónico.",
+    "precio": 3100,
+    "stock": 30,
+    "emoji": "📄"
+  },
+  {
+    "id": 6,
+    "nombre": "Latte Caramelo",
+    "categoria": "Bebidas",
+    "descripcion": "Doble espresso, leche texturizada y caramelo artesanal.",
+    "precio": 3800,
+    "stock": 0,
+    "emoji": "🥤"
+  }
+]
